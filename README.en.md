@@ -1,0 +1,187 @@
+<div align="center">
+  <img src="assets/banner.jpg" alt="Metis Foundry — Mousai Atelier 10" width="100%">
+</div>
+
+<h1 align="center">Metis Foundry · Skill Foundry</h1>
+
+<p align="center"><b>Forge a repeated workflow into a skill your agent can find, trigger, test, and maintain.</b></p>
+
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/metis-foundry"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-metis--foundry-0D1117?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=metis-foundry"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
+  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-blue?style=flat-square">
+</p>
+
+<p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>
+
+<p align="center">Part of <b>Mousai Atelier</b> — ten standalone Agent Skills. Built by <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=metis-foundry">OLITHM</a>.</p>
+
+---
+
+## What it is
+
+Metis Foundry is an Agent Skill for skill engineering. It does not teach a domain; it turns a repeated workflow into an Agent Skill that is loaded correctly, tested against real intent, and safe to update.
+
+- A capability card: inputs, outputs, and at least two explicit non-goals in five lines or fewer.
+- An intent corpus of 20–50 positive and negative examples, each labeled with a reason.
+- A one-line description contract containing capability, English intent, at least five trigger terms, and boundaries.
+- A `SKILL.md` skeleton with completion conditions and a resource index, kept to roughly 220 lines or fewer.
+- A routing matrix, golden/edge/negative evaluations, packaging, versioning, and regression checks.
+
+## Who it is for
+
+**Good fit:** Anyone with a repeated prompt or SOP that should become a reusable skill; anyone whose `SKILL.md` is installed but never selected, selected wrongly, or requires manual naming; teams sharing and maintaining multiple skills.
+
+**Not a fit:** One-off prompts, MCP servers, full plugins, desktop applications, or filling in the domain knowledge inside a skill. This skill provides the skeleton; you or a domain skill provide the content.
+
+## What you get
+
+- A capability card with a clear boundary.
+- A description that routes correctly instead of keyword-stuffing.
+- A SKILL.md that stays lean and points to references.
+- A routing matrix with positive and negative evidence.
+- A repeatable evaluation set and a release checklist.
+
+## Install in 30 seconds
+
+Each project is one self-contained folder. Copy it into your agent's skills directory and keep the folder name as the skill name.
+
+```bash
+git clone https://github.com/dirty1234dirty-dev/metis-foundry.git
+
+# Claude Code
+mkdir -p "$HOME/.claude/skills"
+cp -R metis-foundry ~/.claude/skills/metis-foundry
+
+# Codex
+mkdir -p ~/.codex/skills
+cp -R metis-foundry ~/.codex/skills/metis-foundry
+
+# OpenCode (project-local)
+mkdir -p .opencode/skills
+cp -R metis-foundry .opencode/skills/metis-foundry
+```
+
+For other clients that support Agent Skills, copy the same folder into that client's skills directory; use the client's official documentation for the exact path. Open a new session after installing.
+
+## Quick start
+
+Ask naturally. These prompts are intended to route here:
+
+- Turn our reviewer-response workflow into an Agent Skill that triggers automatically.
+- My SKILL.md is installed but never triggers. Diagnose the description and trigger words.
+- Build five golden cases and three negative cases for this skill, then run an evaluation.
+
+The skill works in order: narrow the boundary, collect real intent, write the description contract, build SKILL.md, test routing, build evaluations, then package and maintain.
+
+## Demo
+
+<p align="center">
+  <a href="assets/demo.mp4"><img src="assets/demo.png" alt="Metis Foundry · Skill Foundry demo" width="100%"></a>
+</p>
+
+<sub>Click the image to play the 15-second demo (MP4, 720p).</sub>
+
+## How auto-trigger works
+
+The agent reads only `name` and `description` from `SKILL.md` to decide whether to load this skill. The description packs four things into one line: the capability, English intent phrases, bilingual trigger words, and boundaries. That is why you can describe the task instead of calling a command.
+
+The skill is selected when your request matches that intent. If it does not trigger, name it once explicitly, for example: “Use the Metis Foundry skill to ...”. Then confirm that the installed folder is named `metis-foundry`.
+
+## Workflow
+
+| Stage | Output | Done when |
+|---|---|---|
+| 1. Define one job | Capability card | Five lines or fewer; at least two non-goals |
+| 2. Collect intent | 20–50 positive and negative examples | Every example has a label and a reason |
+| 3. Write description | One-line contract | Capability, English intent, five triggers, boundary |
+| 4. Build SKILL.md | Skeleton and resource index | Every stage has a completion condition; ≤220 lines |
+| 5. Test triggers | Routing matrix | ≥5 positives hit uniquely; ≥3 negatives avoid |
+| 6. Build evaluations | Golden / edge / negative cases | Pass conditions are observable and rerunnable |
+| 7. Package and maintain | README, version, regression | One folder installs; regression passes |
+
+## Quality gates
+
+- One skill does one job.
+- The description is the routing surface; domain knowledge belongs in references.
+- A positive example must hit this skill uniquely; a negative example must avoid it.
+- No keyword stuffing and no dependency on an absolute local path.
+
+## Common failure modes
+
+- A skill that only triggers when its name is typed.
+- A description that describes the topic but not the user's intent.
+- A SKILL.md that grows into an encyclopedia and loses completion conditions.
+- Evaluations made only of happy paths.
+
+## Repository layout
+
+```text
+metis-foundry/
+├── SKILL.md                        # Auto-trigger entry and workflow
+├── README.md                       # Traditional Chinese guide
+├── README.en.md                    # This page
+├── LICENSE                         # MIT
+├── assets/
+│   ├── banner.jpg                  # 1600×500 series banner
+│   ├── demo.png                    # 1792×1024 key visual
+│   └── demo.mp4                    # 15-second, 720p demo
+├── references/
+│   ├── skill-anatomy.md            # Folder, frontmatter, description formula, line budget
+│   ├── trigger-design.md           # Intent corpus, triggers, counter-triggers, routing matrix
+│   └── eval-and-maintenance.md     # Eval format, scoring, versioning, release checks
+├── templates/
+│   ├── SKILL.template.md           # Skill skeleton template
+│   └── README.template.md          # Skill README template
+└── examples/
+    └── prompts.md                  # Trigger-test corpus for this skill
+```
+
+## Independence
+
+This repository is one self-contained folder. It has no runtime dependencies and no paid service. It can be used alone or as the starting point for a new skill; it does not require any other Mousai Atelier project.
+
+## Customization
+
+You can change:
+
+- Change trigger words and boundaries in `description`, update `examples/prompts.md`, then rerun routing.
+- Add stages to `SKILL.md`, but give every new stage a completion condition and failure handling.
+- Replace the templates in `templates/` with your team's fields while keeping capability, boundary, and completion conditions.
+- Adjust pass thresholds in `references/eval-and-maintenance.md`; do not remove negative cases.
+
+Keep these invariants:
+
+- Do not stuff domain knowledge back into `SKILL.md`.
+- Do not keyword-stuff to force a trigger.
+- Do not make the skill depend on a fixed absolute path.
+- Do not drop negative evaluations to make the score look better.
+
+## Mousai Atelier
+
+Mousai Atelier is a set of ten independent, auto-triggering Agent Skills. Each folder installs and ships on its own; use only the ones you need.
+
+| # | Skill | What it delivers |
+|---|---|---|
+| 01 | [Aeolus Reel](https://github.com/dirty1234dirty-dev/aeolus-reel) | Shot tables, style locks, video prompts, edit QA |
+| 02 | [Ares Tileforge](https://github.com/dirty1234dirty-dev/ares-tileforge) | 2D playable slice, sprites, level pacing, balance |
+| 03 | [Clio Codex](https://github.com/dirty1234dirty-dev/clio-codex) | Literature review, reading cards, drafts, review replies |
+| 04 | [Theia Figure](https://github.com/dirty1234dirty-dev/theia-figure) | Figure contracts, journal-style figures, editable PPTX |
+| 05 | [Calliope Press](https://github.com/dirty1234dirty-dev/calliope-press) | Topics, research, long-form drafts, de-AI editing |
+| 06 | [Daedalus Deck](https://github.com/dirty1234dirty-dev/daedalus-deck) | Posters, infographics, decks, logos, article layout |
+| 07 | [Pygmalion Brush](https://github.com/dirty1234dirty-dev/pygmalion-brush) | Character sheets, style distillation, batch QC |
+| 08 | [Hephaestus Patch](https://github.com/dirty1234dirty-dev/hephaestus-patch) | Change plans, merge triage, diagrams, PR summaries |
+| 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush routes, checklists, handoff |
+| 10 | [**Metis Foundry** (this project)](https://github.com/dirty1234dirty-dev/metis-foundry) | SKILL.md, triggers, routing tests, evaluation, maintenance |
+
+## License
+
+MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; keep the copyright and permission notice.
+
+## Made by OLITHM
+
+[OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=metis-foundry) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
+
+If this skill saves you time, star the repository or share it with someone who needs it.
