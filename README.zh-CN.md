@@ -9,7 +9,7 @@
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
 </p>
 
-<p align="center"><a href="README.en.md">English</a> · <a href="README.md">繁體中文</a> · <b>简体中文</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
 
 <!-- community-badges:start -->
 <p align="center">
@@ -147,7 +147,9 @@ Agent 启动时只看得到每个技能的 `name` 与 `description`。所以本�
 ```text
 metis-foundry/
 ├── SKILL.md                        # 自动触发入口与工作流
-├── README.md                       # 你在读的这一页
+├── README.md                     # English guide
+├── README.zh-TW.md               # 你在读的这一页
+├── README.zh-CN.md               # 简体中文版
 ├── LICENSE                         # MIT
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner
