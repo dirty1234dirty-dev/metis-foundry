@@ -3,7 +3,7 @@ name: metis-foundry
 description: "把一套重複工作流鍛造成可被 Agent 自動發現、正確觸發、可評測與可維護的 Skill：定義能力邊界、撰寫單行 description、設計中英觸發詞與反觸發邊界、建立路由測試、黃金案例與版本維護。Use when the user wants to create, refactor, validate, evaluate, debug or update an Agent Skill, write SKILL.md or README for a skill, design trigger phrases, or understand why a skill does not auto-trigger. 觸發詞：建立技能、寫一個 skill、SKILL.md、觸發詞、自動觸發、技能驗證、技能評測、更新技能、技能資料夾、驗證腳本、readme、skill 結構、觸發。"
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   language: "zh-TW"
   tags: [agent-skills, skill-authoring, trigger-design, evaluation, maintenance]
 ---
