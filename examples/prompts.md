@@ -1,0 +1,6 @@
+- 幫我建立一個會自動觸發的 Agent Skill
+- 檢查我的 SKILL.md 為什麼不觸發
+- 幫我評測並更新現有 skill 的觸發詞
+- 把這套流程包裝成可分享的技能資料夾
+- 寫一份 skill 的 README 和驗證腳本
+- 幫我設計 skill 的 description 和反觸發邊界
