@@ -208,3 +208,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=metis-foundry) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：技能工程 Agent Skill · 寫 SKILL.md · 觸發詞 · 技能評測（點開展開）</summary>
+
+**繁中**：技能工程、建立 Agent Skill、寫 SKILL.md、觸發詞設計、自動觸發除錯、技能評測、路由測試、黃金案例、技能維護、Claude Code 技能、Codex 技能、skill 結構
+
+**English**: agent skill builder · skill engineering · write SKILL.md · trigger word design · auto-trigger debugging · skill evaluation · routing matrix · golden cases · claude code skills · codex skills
+
+</details>
