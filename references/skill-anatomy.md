@@ -41,7 +41,7 @@
 ---
 name: skill-name
 description: "能力。Use when ... 觸發詞：..."
-license: MIT
+license: AGPL-3.0
 metadata:
   version: "1.0.0"
   language: "zh-TW"
@@ -53,7 +53,7 @@ metadata:
 |---|---|---|
 | `name` | 小寫、數字、連字號；等於資料夾名；≤64 字元 | 用空格、大寫、中文 |
 | `description` | 單行、80–1024 字元；能力＋英文意圖＋觸發詞＋邊界 | 寫成功能清單；多行 YAML |
-| `license` | 公開發布用 MIT 等明確授權 | 留空或寫 `see LICENSE` |
+| `license` | 公開發布用 AGPL-3.0 等明確授權 | 留空或寫 `see LICENSE` |
 | `version` | 語意化版本，放在 metadata | 每次改字都升 major |
 | `tags` | 3–6 個英文檢索詞 | 塞 20 個無關詞 |
 

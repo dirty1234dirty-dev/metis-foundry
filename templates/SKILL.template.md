@@ -1,7 +1,7 @@
 ---
 name: <skill-name>
 description: "<做什麼＋產出什麼>。Use when the user asks to <英文意圖 1>, <英文意圖 2>, <英文意圖 3>. 觸發詞：<中文詞 1>、<中文詞 2>、<English keyword>。<不負責的邊界>。"
-license: MIT
+license: AGPL-3.0
 metadata:
   version: "1.0.0"
   language: "zh-TW"

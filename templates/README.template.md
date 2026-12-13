@@ -2,7 +2,7 @@
 
 > <這個技能替你完成什麼，用一句人話。>
 
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-AGPL--3.0-3DA639)
 ![Format](https://img.shields.io/badge/format-Agent%20Skills-blue)
 ![Standalone](https://img.shields.io/badge/dependencies-none-lightgrey)
 
@@ -84,7 +84,7 @@ Agent 只看 `name` 與 `description` 決定是否載入。本技能的 descript
 
 ## 授權
 
-本專案以 MIT 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布，請保留本專案的授權聲明。
+本專案以 GNU AGPL-3.0 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布；若將修改版作為網路服務提供，必須依 AGPL 提供對應原始碼。
 
 ## English summary
 
